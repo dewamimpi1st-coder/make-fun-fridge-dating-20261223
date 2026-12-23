@@ -1,0 +1,9 @@
+transcripts.tar.gz
+out/
+__pycache__/
+requirements-raw.json
+*-session.jsonl
+muse-usage.jsonl
+prompt-file*.txt
+part-*.jsonl
+ppart-*.jsonl
